@@ -1,0 +1,19 @@
+# Environment secrets / రహస్య API కీలు
+.env
+.env.*
+!.env.example
+
+# Python cache / పైథాన్ క్యాష్ ఫైల్స్
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments / వర్చువల్ ఎన్విరాన్మెంట్
+.venv/
+venv/
+ENV/
+
+# Logs & IDE files
+*.log
+.vscode/
+.idea/
